@@ -1,0 +1,1 @@
+© 2019 - 2024 Evgen Rusakov [:octocat:](https://github.com/revgen/) [🛠](https://github.com/revgen/myenv) [📚](https://github.com/revgen/myenv/wiki)
